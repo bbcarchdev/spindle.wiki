@@ -1,3 +1,5 @@
+Except for `uri`, all of the below parameters can be specified either at the root (to query everything) or within a specific partition or collection in order to fix the scope.
+
 | Parameter | Status | Proposed by? | Description |
 | --------- | ------ | ------------ | ----------- |
 | `uri`     | Live   |              | Perform an identifier lookup, results in a 30x redirect to the item if found |

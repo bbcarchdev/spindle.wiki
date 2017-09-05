@@ -22,15 +22,16 @@ Except for `uri`, all of the below parameters can be specified either at the roo
 <br>**Strengthen the graph (make it more usable)**<br>
 - Put on stable platform
 - Proper ETLs to move the data
-- Make relationship queriable
+- Make relationships (between content) queriable
 - Make it easy to mass extract for analytics and machine learning (e.g. all content names and descriptions)
 - Better search against the content
 - Different access requirements for different data
 
 **Widen the graph (add more content)**
-- Interactive
 - Long form articles (news and sports)
+- Interactive
 - Bitesize
+- Taster
 - Recipes
 - Weather
 

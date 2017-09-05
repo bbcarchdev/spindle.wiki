@@ -17,7 +17,7 @@ Except for `uri`, all of the below parameters can be specified either at the roo
 | `duration` | Proposed | Covatic | _Restrict_ results to works with media whose duration matches the specified value (specify `nnnn` for a minimum duration [more than `nnnn` seconds], and `-nnnn` for a maximum [less than `nnnn` seconds) |
 | `date`     | Proposed | | _Restrict_ results to _(a)_ events occurring on the specified date; and _(b)_ works with media which has a publication/broadcast on the specified date |
 
-<br>**Future work for the graph**
+<br>**Future work for the graph:**
 
 <br>**Strengthen the graph (make it more usable)**<br>
 - Put on stable platform

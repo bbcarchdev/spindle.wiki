@@ -17,6 +17,35 @@ Except for `uri`, all of the below parameters can be specified either at the roo
 | `duration` | Proposed | Covatic | _Restrict_ results to works with media whose duration matches the specified value (specify `nnnn` for a minimum duration [more than `nnnn` seconds], and `-nnnn` for a maximum [less than `nnnn` seconds) |
 | `date`     | Proposed | | _Restrict_ results to _(a)_ events occurring on the specified date; and _(b)_ works with media which has a publication/broadcast on the specified date |
 
+<br>**Additional data to add that would not be queriable**
+Strengthen the graph (make it more usable)
+- Put on stable platform
+- Proper ETLs to move the data
+- Make relationship queriable
+- Make it easy to mass extract for analytics and machine learning (e.g. all content names and descriptions)
+- Better search against the content
+- Different access requirements for different data
+
+Widen the graph (add more content)
+- Interactive
+- Long form articles (news and sports)
+- Bitesize
+- Recipes
+- Weather
+
+Deepen the graph (add more data for the content)
+- Channel
+- Screening times
+- Existing tags (as already in the system)
+- ML based descriptors (with confidence)
+- Key people (director, actors, etc)
+- Target audience age
+- Audience numbers
+- Production costs
+- Mood (using http://mood.bbcredux.com/) 
+
+
+
 <br>**List of example requests against the graph:** <br>
 - Give me … pieces of content of a specific type with a specific length that cover these topics …
 - Give me … pieces of content of a specific type with a specific length that are similar to these pieces of content…

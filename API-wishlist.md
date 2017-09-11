@@ -16,42 +16,68 @@ Except for `uri`, all of the below parameters can be specified either at the roo
 | `about`   | Proposed | MM | _Restrict_ results to those items which have one or more of the specified concept URIs as a topic |
 | `duration-min`, `duration-max` | Dev | Covatic | _Restrict_ results to works with media whose duration matches the specified range (either bound is optional), in seconds |
 | `date`     | Proposed | | _Restrict_ results to _(a)_ events occurring on the specified date; and _(b)_ works with media which has a publication/broadcast on the specified date |
+| `similar`  | Proposed | GS | _Restrict_ results to those items within a certain (optionally-specifiable) distance of the _n_-dimensional coordinates of the specified item(s) |
 
-<br>**Future work for the graph:**
+## Future work for the Datalab graph:
 
-<br>**Strengthen the graph (make it more usable)**<br>
-- Put on stable platform
-- Proper ETLs to move the data
-- Make relationships (between content) queriable
-- Make it easy to mass extract for analytics and machine learning (e.g. all content names and descriptions)
-- Better search against the content
-- Different access requirements for different data
+### Strengthen the graph (make it more usable)
 
-**Widen the graph (add more content)**
-- Long form articles (news and sports)
-- Interactive
-- Bitesize
-- Taster
-- Recipes
-- Weather
+* Put on stable platform
+* Proper ETLs to move the data
+* Make relationships (between content) queriable
+* Make it easy to mass extract for analytics and machine learning (e.g. all content names and descriptions)
+* Better search against the content
+* Different access requirements for different data
 
-**Deepen the graph (add more data for the content)**
-- Channel
-- Screening times
-- Existing tags (as already in the system)
-- ML based descriptors (with confidence)
-- Key people (director, actors, etc)
-- Target audience age
-- Audience numbers
-- Production costs
-- Mood (using http://mood.bbcredux.com/) 
+### Widen the graph (add more content)
 
-<br>**List of example requests we want to be able to run against the graph:** <br>
-- Give me … pieces of content of a specific type with a specific length that cover these topics …
-- Give me … pieces of content of a specific type with a specific length that are similar to these pieces of content…
-- Tell me how much content we have on …
-- Tell me how much content we have on … of length … that was created before …
-- Tell me all the names and descriptors of news articles that were created since …
-- Tell me the average length of content on … and how that compares based on which year it was created in
-- Tell me how many minutes of total content we have on …
-- Give me all the descriptions used for content that was created in the last … months
+* Long form articles (news and sports)
+* Interactive
+* Bitesize
+* Taster
+* Recipes
+* Weather
+
+### Deepen the graph (add more data for the content)
+
+* Channel
+
+_Ought_ to be present in the data, indexing/query TBC
+
+* Screening times
+
+Present but not meaningfully indexed (broadcast events are first-order entities)
+
+* Existing tags (as already in the system)
+
+Straightforward
+
+* ML based descriptors (with confidence)
+
+Named graphs with their own attributes → index confidence factors
+
+* Key people (director, actors, etc)
+
+As with existing tags
+
+* Target audience age
+* Audience numbers
+* Production costs
+* Mood (using http://mood.bbcredux.com/) 
+
+### List of example requests we want to be able to run against the graph:
+
+* Give me … pieces of content of a specific type with a specific length that cover these topics …
+
+`limit`, `type`, `duration-min` & `duration-max`, `about`
+
+* Give me … pieces of content of a specific type with a specific length that are similar to these pieces of content…
+
+`limit`, `type`, `duration-min` & `duration-max`, `similar` (see note regarding `similar` above)
+
+* Tell me how much content we have on …
+* Tell me how much content we have on … of length … that was created before …
+* Tell me all the names and descriptors of news articles that were created since …
+* Tell me the average length of content on … and how that compares based on which year it was created in
+* Tell me how many minutes of total content we have on …
+* Give me all the descriptions used for content that was created in the last … months

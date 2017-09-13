@@ -23,7 +23,8 @@ Except for `uri`, all of the below parameters can be specified either at the roo
 ### Strengthen the graph (make it more usable)
 
 * Put on stable platform
-* Proper ETLs to move the data (do we need to rethink our sources at this point?)
+* Proper ETLs to move the data 
+* Get data from the authoritative sources (rather than some of the short cuts we have used to date)
 * Make relationships (between content) queriable
 * Make it easy to mass extract for analytics and machine learning (e.g. all content names and descriptions)
 * Better search against the content
